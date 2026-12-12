@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or frozen audit baseline, please cite it as below."
+title: "MedCheck AI V4.1 — Frozen Open-Box Drug-Drug Interaction Audit Baseline"
+version: "v4.1-audit-baseline"
+date-released: "2026-11-19"
+authors:
+  - family-names: "Panchal"
+    given-names: "Yash"
+    affiliation: "Independent Researcher, Vadodara, Gujarat, India"
+repository-code: "https://github.com/panchaly152-alt/drug-interaction-checker"
+url: "https://github.com/panchaly152-alt/drug-interaction-checker/blob/main/app.py"
+abstract: >-
+  Frozen source-code baseline (1,864 lines; 360 interaction rules [353 unique];
+  768 drug vocabulary mappings) for the open-box structural, combinatorial,
+  W3C/HL7 PDDI completeness, and ONC-15 negative-space recall audit of MedCheck AI V4.1.
+keywords:
+  - drug-drug interactions
+  - clinical decision support
+  - pharmacoinformatics
+  - evidence traceability
+  - W3C HL7 PDDI
+  - algorithmic audit
+license: MIT
